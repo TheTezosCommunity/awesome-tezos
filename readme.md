@@ -121,6 +121,8 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
 -   [FA2 Bakery](https://fa2-bakery.netlify.app/)
 -   [seeded.art](https://seeded.art/)
     > Archive of fxhash generative art with seeded playback, profiles, and articles.
+-   [FONY Music](https://fony.fun/)
+    > Release studio inside the FONY web radio and player: mint an album as a single HTML player NFT on Tezos through objkt.
 
 ([top](#contents))
 
@@ -306,5 +308,6 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 -   [skullzarmy](https://github.com/skullzarmy)
 -   [LaBoulange](https://github.com/LaBoulange)
 -   [emptyname-org](https://github.com/emptyname-org)
+-   [wadadawadada](https://github.com/wadadawadada)
 
 ([top](#contents))
