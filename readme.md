@@ -108,6 +108,7 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
 -   [Emergent Properties](https://emprops.ai/)
 -   [Aleatory](https://aleatory.art)
 -   [REJKT](https://rejkt.xyz)
+-   [Raster](https://www.raster.art/)
 
 ([top](#contents))
 
@@ -307,6 +308,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 -   [skullzarmy](https://github.com/skullzarmy)
 -   [LaBoulange](https://github.com/LaBoulange)
 -   [emptyname-org](https://github.com/emptyname-org)
+-   [janlerandom](https://github.com/janlerandom)
 -   [ryangtanaka-org](https://github.com/ryangtanaka-org)
 
 ([top](#contents))
