@@ -286,6 +286,7 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
     > An EVM-compatible layer 2 built on Tezos Smart Rollup technology
     -   [Etherlink Explorer](https://etherlink.blockscout.com/)
     -   [Etherlink Bridge](https://bridge.etherlink.com/)
+    -   [Bitpont Swaps on Etherlink](https://www.bitpont.com/swap/etherlink/)
 
 ## MISC
 
@@ -313,5 +314,6 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 -   [wadadawadada](https://github.com/wadadawadada)
 -   [janlerandom](https://github.com/janlerandom)
 -   [ryangtanaka-org](https://github.com/ryangtanaka-org)
+-   [bitpont](https://github.com/bitpont)
 
 ([top](#contents))
