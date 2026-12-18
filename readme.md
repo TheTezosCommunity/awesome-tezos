@@ -100,7 +100,6 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
 -   [Objkt](https://objkt.com/)
 -   [fxhash](https://www.fxhash.xyz/)
 -   [Teia.art](https://teia.art/)
--   [Teia.cafe](https://www.teia.cafe/)
 -   [TzRaffles.fun](https://www.tzraffles.fun/)
 -   [ArtDex](https://artdex.io/)
 -   [Tezos Art Vending Machine](https://www.vendingnfts.xyz/)
@@ -122,6 +121,8 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
 -   [FA2 Bakery](https://fa2-bakery.netlify.app/)
 -   [seeded.art](https://seeded.art/)
     > Archive of fxhash generative art with seeded playback, profiles, and articles.
+-   [teia.cafe](https://teia.cafe/)
+    > Copyright registration, licensing and enforcement for artists on Tezos, plus plain-language on-chain analytics.
 
 ([top](#contents))
 
@@ -308,5 +309,6 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 -   [LaBoulange](https://github.com/LaBoulange)
 -   [emptyname-org](https://github.com/emptyname-org)
 -   [janlerandom](https://github.com/janlerandom)
+-   [ryangtanaka-org](https://github.com/ryangtanaka-org)
 
 ([top](#contents))
