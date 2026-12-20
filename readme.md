@@ -72,6 +72,7 @@ You too can support this list and <strong>The Tezos Community</strong> directly 
 
 -   [Kukai](https://wallet.kukai.app/)
 -   [Temple](https://templewallet.com/)
+-   [Fluid](https://fluidwallet.dpdns.org/)
 
 ([top](#contents))
 
@@ -314,6 +315,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 -   [wadadawadada](https://github.com/wadadawadada)
 -   [janlerandom](https://github.com/janlerandom)
 -   [ryangtanaka-org](https://github.com/ryangtanaka-org)
+-   [Townsvilledh](https://github.com/Townsvilledh)
 -   [bitpont](https://github.com/bitpont)
 
 ([top](#contents))
